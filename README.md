@@ -1,5 +1,26 @@
 # Pixel Mail 0.4
-**English edition · Zcash Build Weekend Kazakhstan**
+**Zcash Build Weekend Kazakhstan**
+**Category — Identity, Access & Communication**
+
+## Team
+
+- Nurali — Project concept and product design.
+- Mansur — Project planning and idea development.
+
+## AI Assistance
+
+ChatGPT and OpenAI Codex assisted with software
+development, testing, documentation and the
+Android wallet integration.
+
+## Privacy
+
+Pixel Mail processes postcards locally.
+The application does not collect wallet keys,
+personal information or transaction history.
+Anyone with access to the encoded memo can
+decode its contents.
+
 
 Draw an animated postcard, preview it, and attach its encoded frames to a Zcash Testnet payment request. The animation itself goes in the memo, not a link to a hosted GIF. Pixel Mail runs locally and never stores keys, signs transactions, or sends payments.
 
